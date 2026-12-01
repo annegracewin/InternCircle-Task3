@@ -1,0 +1,7 @@
+id,date,amount,category,description,payment_method
+1,2026-11-01,120.00,Food,College lunch,UPI
+2,2026-11-02,45.00,Transport,Bus fare,Cash
+3,2026-11-03,350.00,Education,Python course,UPI
+4,2026-11-04,210.00,Food,Groceries,UPI
+5,2026-11-05,499.00,Entertainment,Movie ticket,Card
+6,2026-11-06,80.00,Transport,Auto fare,Cash
